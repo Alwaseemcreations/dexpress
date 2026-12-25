@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lectures | Sheik Ebunoluwapo Al-Hareery</title>
+<meta name="description" content="Islamic lectures by Sheik Ebunoluwapo Al-Hareery on YouTube, Spotify, Audiomack and Apple Music.">
+<meta name="theme-color" content="#1B3A8A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sheik Ebunoluwapo Al-Hareery">
+<meta property="og:title" content="Lectures | Sheik Ebunoluwapo Al-Hareery">
+<meta property="og:description" content="Islamic lectures by Sheik Ebunoluwapo Al-Hareery on YouTube, Spotify, Audiomack and Apple Music.">
+<meta property="og:image" content="assets/images/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lectures | Sheik Ebunoluwapo Al-Hareery">
+<meta name="twitter:description" content="Islamic lectures by Sheik Ebunoluwapo Al-Hareery on YouTube, Spotify, Audiomack and Apple Music.">
+<meta name="twitter:image" content="assets/images/og-image.jpg">
+<!-- After the domain is connected, add: <link rel="canonical" href="https://YOUR-DOMAIN/lectures.html"> (see README) -->
+<script>
+  /* Apply the saved light/dark choice before the page paints (prevents a flash). */
+  (function () { try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {} })();
+</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="lectures">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero" data-pattern>
+  <div class="container"><span class="hero-eyebrow">Lectures</span><h1>Lectures, Video and Audio</h1>
+  <p>Watch on YouTube or listen on Spotify, Audiomack and Apple Music. Players load only when you tap them, to save your mobile data.</p></div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="tabs" role="tablist" aria-label="Lecture format">
+      <button class="tab" role="tab" id="tab-video" aria-selected="true" aria-controls="panel-video" type="button">Video</button>
+      <button class="tab" role="tab" id="tab-audio" aria-selected="false" aria-controls="panel-audio" type="button" tabindex="-1">Audio</button>
+    </div>
+    <div id="panel-video" role="tabpanel" aria-labelledby="tab-video">
+      <div data-embed="youtube"></div>
+      <div data-hide-empty><h2 style="margin-top:var(--s6)">Featured lectures</h2><ul class="lecture-list" data-render="lecture-items"></ul></div>
+    </div>
+    <div id="panel-audio" role="tabpanel" aria-labelledby="tab-audio" hidden>
+      <div class="media-grid">
+        <div data-embed="spotify"></div>
+        <div class="info-block">
+          <h3><span data-icon="audio"></span>Listen anywhere</h3>
+          <p class="info-line">His recordings are also available on these platforms:</p>
+          <div class="platforms" data-render="social"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

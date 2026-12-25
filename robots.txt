@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# After connecting your domain, replace YOUR-DOMAIN below (see README).
+Sitemap: https://YOUR-DOMAIN/sitemap.xml
